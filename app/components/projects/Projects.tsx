@@ -4,7 +4,7 @@ import React from "react";
 import Image from "next/image";
 import { motion, useReducedMotion } from "motion/react";
 import projectPic from "@/public/Nongor-Foundation.png";
-import projectPic2 from "@/public/Nongor-Foundation.png"; // 👈 পরে আসল ইমেজ দিয়ে বদলান
+import projectPic2 from "@/public/style_haven.png";
 import projectPic3 from "@/public/Nongor-Foundation.png"; // 👈 পরে আসল ইমেজ দিয়ে বদলান
 import type { StaticImageData } from "next/image";
 
@@ -30,13 +30,12 @@ const projects: Project[] = [
     title: "E-commerce Platform",
     description:
       "A full-stack e-commerce platform with product listing, cart, checkout, and admin dashboard.",
-    tech: ["React", "Node.js", "MongoDB", "Stripe", "JWT"],
+    tech: ["Next.js", "Tailwind", "Node.js", "MongoDB", "JWT"],
     image: projectPic2,
-    liveUrl: "https://your-ecommerce.vercel.app/",
-    githubUrl: "https://github.com/your-username/ecommerce",
+    liveUrl: "https://style-haven-client.vercel.app/",
   },
   {
-    title: "Task Manager App",
+    title: "Video Streaming App",
     description:
       "A productivity app to manage daily tasks with drag-and-drop, filters, and local storage persistence.",
     tech: ["Next.js", "TypeScript", "Tailwind", "Framer Motion"],
@@ -171,7 +170,6 @@ const Projects = () => {
                   : {
                       y: [0, -16, 0],
                       x: [0, index % 2 === 0 ? 6 : -6, 0],
-                      rotate: [0, index % 2 === 0 ? 0.6 : -0.6, 0],
                     }
               }
               transition={{
@@ -187,29 +185,19 @@ const Projects = () => {
                   ease: "easeInOut",
                   delay: index * 0.7,
                 },
-                rotate: {
-                  duration: 7 + index * 0.5,
-                  repeat: Infinity,
-                  ease: "easeInOut",
-                  delay: index * 0.6,
-                },
               }}
               whileHover={{
                 y: -24,
                 scale: 1.03,
-                rotate: 0,
                 transition: { duration: 0.4, ease: "easeOut" },
               }}
-              style={{
-                filter:
-                  "drop-shadow(0 20px 25px rgba(0,0,0,0.08)) drop-shadow(0 8px 10px rgba(0,0,0,0.04))",
-              }}
               className="group relative rounded-3xl overflow-hidden
-                         bg-white/90 dark:bg-gray-900/80 backdrop-blur-xl
-                         border border-white/60 dark:border-white/10
+                         bg-white dark:bg-gray-900
+                         border border-gray-200/80 dark:border-white/10
+                         shadow-2xl shadow-gray-300/40 dark:shadow-black/40
                          hover:border-orange-300/60 dark:hover:border-orange-400/30
                          transition-colors duration-300
-                         will-change-transform"
+                         "
             >
               {/* ইমেজ + hover overlay */}
               <div className="relative w-full aspect-video overflow-hidden">
@@ -264,7 +252,7 @@ const Projects = () => {
                       key={t}
                       className="px-2.5 py-1 text-xs font-medium rounded-full
                                  bg-orange-400/10 text-orange-500 dark:text-orange-400
-                                 border border-orange-400/20 backdrop-blur-sm"
+                                 border border-orange-400/20"
                     >
                       {t}
                     </span>

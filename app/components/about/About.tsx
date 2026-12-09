@@ -4,16 +4,17 @@ import React, { useRef } from "react";
 import { motion, useScroll, useTransform } from "motion/react";
 
 const stats = [
-  { label: "Projects Built", value: "12+" },
-  { label: "Technologies", value: "8+" },
-  { label: "Months Learning", value: "18" },
+  { label: "Projects Built", value: "3+" },
+  { label: "Technologies", value: "12+" },
+  { label: "Months Learning", value: "24" },
   { label: "Coffee Cups", value: "∞" },
 ];
 
 const highlights = [
   "React & Next.js",
-  "TypeScript",
+  "Javascript & TypeScript",
   "Tailwind CSS",
+  "express.js",
   "Node.js",
   "MongoDB",
   "Framer Motion",
